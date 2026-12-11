@@ -1,0 +1,54 @@
+2026-12-08 15:47:02,829 | INFO | Forecast requested: Potato
+2026-12-08 15:47:02,830 | INFO | Reading 15 Excel files
+2026-12-08 15:47:12,770 | INFO | Clean rows: 156884
+2026-12-08 15:47:12,830 | INFO | Testing models for Potato
+2026-12-08 15:47:16,026 | INFO | Potato best model: Random Forest {'max_depth': 3} (MAE 193)
+2026-12-08 15:48:30,467 | INFO | Forecast requested: Onion
+2026-12-08 15:48:30,467 | INFO | Testing models for Onion
+2026-12-08 15:48:33,681 | INFO | Onion best model: Random Forest {'max_depth': 6} (MAE 466)
+2026-12-08 15:50:57,971 | INFO | Forecast requested: Onion
+2026-12-08 15:50:57,971 | INFO | Reading 15 Excel files
+2026-12-08 15:50:58,942 | INFO | Cache cleared
+2026-12-08 15:50:58,957 | INFO | Forecast requested: Onion
+2026-12-08 15:50:58,962 | INFO | Reading 15 Excel files
+2026-12-08 15:51:16,382 | INFO | Clean rows: 156884
+2026-12-08 15:51:16,631 | INFO | Testing models for Onion
+2026-12-08 15:51:17,967 | INFO | Clean rows: 156884
+2026-12-08 15:51:18,079 | INFO | Testing models for Onion
+2026-12-08 15:51:24,128 | INFO | Onion best model: Random Forest {'max_depth': 6} (MAE 466)
+2026-12-08 15:51:24,572 | INFO | Onion best model: Random Forest {'max_depth': 6} (MAE 466)
+2026-12-08 15:52:18,932 | INFO | Forecast requested: Tomato
+2026-12-08 15:52:18,933 | INFO | Testing models for Tomato
+2026-12-08 15:52:20,255 | INFO | Cache cleared
+2026-12-08 15:52:20,258 | INFO | Forecast requested: Tomato
+2026-12-08 15:52:20,259 | INFO | Reading 15 Excel files
+2026-12-08 15:52:28,757 | INFO | Tomato best model: Ridge {'alpha': 1} (MAE 748)
+2026-12-08 15:52:32,292 | INFO | Clean rows: 156884
+2026-12-08 15:52:32,353 | INFO | Testing models for Tomato
+2026-12-08 15:52:35,627 | INFO | Tomato best model: Ridge {'alpha': 1} (MAE 748)
+2026-12-08 15:54:00,685 | INFO | Forecast requested: Onion
+2026-12-08 15:54:00,685 | INFO | Reading 15 Excel files
+2026-12-08 15:54:06,285 | INFO | Forecast requested: Tomato
+2026-12-08 15:54:06,290 | INFO | Reading 15 Excel files
+2026-12-08 15:54:14,856 | INFO | Clean rows: 156884
+2026-12-08 15:54:15,097 | INFO | Testing models for Onion
+2026-12-08 15:54:22,716 | INFO | Clean rows: 156884
+2026-12-08 15:54:22,866 | INFO | Testing models for Tomato
+2026-12-08 15:54:25,707 | INFO | Onion best model: Random Forest {'max_depth': 6} (MAE 466)
+2026-12-08 15:54:27,604 | INFO | Tomato best model: Ridge {'alpha': 1} (MAE 748)
+2026-12-08 15:57:14,171 | INFO | Forecast requested: Onion
+2026-12-08 15:57:23,318 | INFO | Forecast requested: Potato
+2026-12-08 15:57:23,318 | INFO | Testing models for Potato
+2026-12-08 15:57:26,706 | INFO | Potato best model: Random Forest {'max_depth': 3} (MAE 193)
+2026-12-08 15:57:32,365 | INFO | Forecast requested: Tomato
+2026-12-08 15:58:06,138 | INFO | Forecast requested: Onion
+2026-12-08 15:58:10,895 | INFO | Forecast requested: Potato
+2026-12-08 15:58:29,968 | INFO | Forecast requested: Tomato
+2026-12-11 09:23:53,815 | INFO | Forecast requested: Onion
+2026-12-11 09:23:53,816 | INFO | Reading 15 Excel files
+2026-12-11 09:24:03,845 | INFO | Clean rows: 156884
+2026-12-11 09:24:03,901 | INFO | Testing models for Onion
+2026-12-11 09:24:07,077 | INFO | Onion best model: Random Forest {'max_depth': 6} (MAE 466)
+2026-12-11 09:25:29,601 | INFO | Forecast requested: Potato
+2026-12-11 09:25:29,602 | INFO | Testing models for Potato
+2026-12-11 09:25:32,782 | INFO | Potato best model: Random Forest {'max_depth': 3} (MAE 193)
